@@ -1,0 +1,7 @@
+Model,Val PR-AUC
+XGBoost + Class Weights,0.83
+XGBoost + SMOTE,0.811
+RF + Class Weights,0.778
+RF + SMOTE,0.765
+RF + Undersampling,0.698
+XGBoost + Undersampling,0.52

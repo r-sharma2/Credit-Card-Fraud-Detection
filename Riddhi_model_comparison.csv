@@ -1,0 +1,7 @@
+Model,Accuracy,Precision,Recall,F1,PR-AUC,Cost ($)
+XGBoost + Class Weights,1.0,0.872,0.837,0.854,0.882,2003.1
+XGBoost + SMOTE,0.999,0.79,0.847,0.818,0.855,1950.32
+RF + Class Weights,0.999,0.844,0.776,0.809,0.825,4192.22
+RF + SMOTE,0.999,0.55,0.847,0.667,0.818,2358.98
+RF + Undersampling,0.97,0.049,0.908,0.093,0.719,9913.71
+XGBoost + Undersampling,0.961,0.039,0.918,0.075,0.579,12357.71
